@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this solution, please cite it as below."
+title: "Sharp C^k Approximation Dimensions and Basis-Free Covariance-Kernel Comparison for Random Plane Wave and Bargmann-Fock Fields (PC-2968)"
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: University of Hong Kong
+date-released: 2026-12-27
